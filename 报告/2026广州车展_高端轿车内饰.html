@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 广州国际汽车展览会 · 高端轿车内饰</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f3efe6;
+    --paper-2: #e7e1d4;
+    --ink: #1c1915;
+    --body: #2a2622;
+    --muted: #6a6158;
+    --cinnabar: #8c3a2f;
+    --bronze: #8a7355;
+    --rule: #d5cbb8;
+    --measure: 42rem;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--body);
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+    font-weight: 400;
+  }
+  .spine {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 14px;
+    background: var(--cinnabar);
+    z-index: 5;
+  }
+  a { color: inherit; text-decoration: none; }
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: baseline;
+    padding: 18px 7vw 14px 4vw;
+    background: rgba(243, 239, 230, 0.92);
+    border-bottom: 1px solid var(--rule);
+    backdrop-filter: blur(8px);
+  }
+  .nav-brand {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", "WenQuanYi Micro Hei", serif;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    color: var(--cinnabar);
+  }
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .nav-links a:hover { color: var(--cinnabar); }
+  .cover {
+    min-height: calc(100vh - 56px);
+    padding: 12vh 7vw 10vh 8vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+  }
+  .cover::before {
+    content: "";
+    position: absolute;
+    left: 8vw;
+    top: 14vh;
+    width: 1px;
+    height: 18vh;
+    background: var(--cinnabar);
+  }
+  .kicker {
+    margin: 0 0 28px;
+    color: var(--cinnabar);
+    font-size: 14px;
+    letter-spacing: 0.18em;
+  }
+  h1 {
+    margin: 0;
+    max-width: 11em;
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", "WenQuanYi Micro Hei", serif;
+    font-weight: 600;
+    font-size: clamp(46px, 6vw, 76px);
+    line-height: 1.18;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+  h1 em {
+    font-style: normal;
+    color: var(--cinnabar);
+  }
+  .deck {
+    max-width: 38rem;
+    margin: 36px 0 0;
+    font-size: 20px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .cover-meta {
+    margin-top: 64px;
+    display: flex;
+    gap: 48px;
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+  }
+  main { padding: 0 7vw 12vh 8vw; }
+  .chapter { padding-top: 96px; scroll-margin-top: 112px; }
+  .chapter-label {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    color: var(--cinnabar);
+    font-family: "Noto Serif SC", serif;
+    font-size: 14px;
+    letter-spacing: 0.22em;
+  }
+  h2 {
+    margin: 12px 0 18px;
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", "WenQuanYi Micro Hei", serif;
+    font-weight: 600;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.25;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+  }
+  .lead {
+    max-width: var(--measure);
+    margin: 0 0 48px;
+    font-size: 19px;
+    color: var(--ink);
+  }
+  article {
+    max-width: var(--measure);
+    padding: 36px 0 8px;
+    border-top: 1px solid var(--rule);
+  }
+  .idx {
+    font-family: "Noto Serif SC", "Times New Roman", serif;
+    color: var(--cinnabar);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+  }
+  h3 {
+    margin: 8px 0 16px;
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", "WenQuanYi Micro Hei", serif;
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+  p { margin: 0 0 16px; }
+  .src {
+    margin-top: 8px;
+    color: var(--bronze);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .aside {
+    max-width: var(--measure);
+    margin: 28px 0 0;
+    padding: 22px 0 4px 22px;
+    border-left: 1px solid var(--cinnabar);
+    color: var(--ink);
+  }
+  .trend {
+    max-width: var(--measure);
+    margin: 0 0 42px;
+  }
+  .trend h3 { font-size: 26px; }
+  .close {
+    max-width: 36rem;
+    margin-top: 18px;
+    font-family: "Noto Serif SC", "Songti SC", serif;
+    font-size: 26px;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  footer {
+    margin-top: 80px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    max-width: var(--measure);
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  @media (max-width: 720px) {
+    .spine { width: 8px; }
+    .nav, .cover, main { padding-left: 22px; padding-right: 20px; }
+    .nav { flex-direction: column; gap: 8px; }
+    .cover { min-height: auto; padding-top: 18vh; padding-bottom: 8vh; }
+    h1 { font-size: 40px; }
+    .cover-meta { flex-direction: column; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="spine" aria-hidden="true"></div>
+<header class="nav">
+  <div class="nav-brand">广州车展 · 内饰</div>
+  <nav class="nav-links">
+    <a href="#craft">工艺</a>
+    <a href="#material">材质</a>
+    <a href="#design">设计</a>
+  </nav>
+</header>
+
+<section class="cover">
+  <p class="kicker">2026 广州国际汽车展览会</p>
+  <h1>内饰分三章<br><em>工艺，材质，设计</em></h1>
+  <p class="deck">高端轿车的座舱常被写成一句话。这句话里其实有三件事：怎么做，用什么，以及后排、中线和纹样被布置成什么样子。下面按这三章分开记。车以六台为主，材料取自与展出车型相关的产品说明和车展记述，彼此不混用。</p>
+  <div class="cover-meta">
+    <span>广交会展馆 · 11.27–12.06</span>
+    <span>尊界 · 鼎曜 · 红旗 H9 · 迈巴赫 · Horch · i7</span>
+  </div>
+</section>
+
+<main>
+  <section class="chapter" id="craft">
+    <div class="chapter-label">壹 / 工艺</div>
+    <h2>做法</h2>
+    <p class="lead">这一章只记刀、针、镶、织、切面和开孔。皮料、木材、玉石的名字留在下一章。工序若只给出道数、没有展开步骤，就停在道数上，不补写过程。</p>
+
+    <article>
+      <div class="idx">01</div>
+      <h3>尊界 S800 典藏大观</h3>
+      <p>细木镶嵌写在官网和 6 月上市稿里。官网的说法是真木与金属交织，拼出菱形。新华网 6 月 26 日的上市稿写全车 18 处真木饰板，工序超过十道，拼合到毫厘；图案以尊界标识为底，另有龙、虎、马、牛四种。11 月 28 日的车展稿没有再数这 18 处，也没有再写十道。</p>
+      <p>皮面的纹路按内饰分开。远山青黛是 T 型纹加编织纹，手工编织超过二十道。旭日曜金在 T 型纹上加了菱形的尊界标识，肩靠刺绣合计 27 万针，针距 0.35 毫米。中央旋翼挡板上是 MAEXTRO 刺绣字标。锦绣繁花是 20 万元的选装：星空顶 51 万针，靠枕 22 万针，安全带肩带 8 万针，织法为双层威尔顿。官网把同一套羊毛写成脚垫，上市稿写成地毯。</p>
+      <p>水晶旋钮在官网写为 116 个切面，并有一圈金色饰圈。切面角度和分刀次数，官网与上市稿都没有写。</p>
+      <p>新浪 11 月 27 日写的是尊界 S800，不是典藏大观。那篇没有工序和针数。易车称展出的典藏大观把细木镶嵌列为全系标配，锦绣繁花选装 20 万元。新华网确认典藏大观在鸿蒙智行展台，只概括为精工工艺。</p>
+      <p class="src">鸿蒙智行官网及配置表；新华网 2026 年 6 月 26 日上市稿；新浪 11 月 27 日；易车 11 月 30 日；新华网 11 月 28 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">02</div>
+      <h3>仰望鼎曜</h3>
+      <p>广州现场稿写下的做法有四项。快科技写门板为苏绣劈丝，纹样是云纹。新华财经写打孔加刺绣，纹样是山海云雷纹。劈丝与打孔刺绣并列，不合成一种纹样。出风口为手工雕琢，再以钻切和镶嵌完成平安扣，前后各一，共六处。新华财经写呼吸灯在门板上勾出园林叠景；快科技写的是隐藏式氛围灯。光的做法，两篇用词也不一样。</p>
+      <p>60 个切面的宝石、行政岛台和副驾一键折叠，出现在 11 月 7 日阿布扎比的行政版说明里。广州的开幕稿没有再写这三项。</p>
+      <p class="src">快科技 11 月 27 日；新华财经 11 月 28 日；阿布扎比发布为 11 月 7 日前后的产品说明。</p>
+    </article>
+
+    <article>
+      <div class="idx">03</div>
+      <h3>红旗 H9</h3>
+      <p>H9 被写到的做法是切面和镶嵌。274 这个数字在 9 月静态品鉴、11 月预售、11 月 26 日探馆和 11 月 27 日上市稿里一致。称呼不一致：水晶、璀璨水晶、K9 水晶。稿子没有写切面角度，没有写分几刀，也没有写手工或机切。</p>
+      <p>镶嵌只在 9 月 16 日的品鉴稿里带上道数：20 道工序的真铝镶嵌木纹饰板。20 道分别是什么，没有列出。同篇把方胜纹用在木饰、门板饰条和座椅绗缝上，没有写明这 20 道就是用来做方胜。11 月的上市稿和探馆稿都没有再提 20 道。探馆稿把木材写成桦木，上市稿写成木纹。</p>
+      <p class="src">联合引擎，9 月 16 日静态品鉴；预售稿 11 月 7 日；新浪探馆 11 月 26 日；新浪上市 11 月 27 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">04</div>
+      <h3>迈巴赫 S 级</h3>
+      <p>新一代于 3 月 24 日在北京做全球首秀。车身双色漆由工匠手工喷涂，一台约一周，这是外表。座舱里写明的表面处理，是木饰开孔：炭灰橡木一种，琥珀棕鱼骨纹一种。风暴灰方案把钻石珩缝延到门板，并加深白色滚边。稿子用的是“珩缝”。</p>
+      <p>银杯来自 Robbe &amp; Berking，不是奔驰厂内的錾刻。车上对应的做法，是后排中控台的双杯架按杯子收口，行进时仍能托住。广州车展的栏目把一台双拼色、V12 的迈巴赫放在展台 C 位，座舱只写成后排的仪式感，没有把开孔、珩缝和杯架再描述一次。</p>
+      <p class="src">新华网 2026 年 3 月 25 日，记 3 月 24 日全球首秀；易车 11 月 30 日广州展台记述。</p>
+    </article>
+
+    <article>
+      <div class="idx">05</div>
+      <h3>奥迪 A8L Horch</h3>
+      <p>一汽奥迪的车型折页写，座椅皮面取欧洲产区头层牛皮，经植物鞣制，并称一针一线出自手工。装备表写华格纳真皮，座椅和门板为菱形缝线。没有针数，也没有把菱形缝线拆成工序。</p>
+      <p>2026 年广州，新华网 12 月 1 日的一汽奥迪阵容稿点名 A5L、全新 A6L 和 A6L e-tron，没有写 Horch。内饰工艺没有在车展稿里被清点。下面用的是 2024 年第二季度仍在售车型的折页。</p>
+      <p class="src">一汽奥迪 A8L Horch 折页，更新于 2024 年第二季度；新华网 2026 年 12 月 1 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">06</div>
+      <h3>宝马 i7</h3>
+      <p>中国配置表把“璀璨水晶质感内饰组件”列为各等级都有的装备，没有公布切面数量，也没有公布研磨道数。木饰表面分几类：椴木细线纹开孔、橡木配灰色高光、白蜡木配灰色金属开孔、黑色细线纹配高光金属、椴木配钢琴漆、白蜡木开孔，以及碳纤维配钢琴漆。羊绒不是一道缝制工艺，它是与全 Merino 真皮组合的一种选装，只出现在 xDrive60L。</p>
+      <p>广州车展对改款 7 系和 i7 的记述，集中在视平线全景显示和前排屏幕。11 月 17 日的前瞻还列过光韵饰板和星轨天幕，对象是 7 系的内饰首发，不是 i7 的单独清单；12 月 4 日的展后稿没有复核这些表面。水晶组件的切面，不能从这场首秀里读出来。</p>
+      <p class="src">宝马中国 i7 配置表，适用于 2026 年 4 月起生产的车型；易车 11 月 27 日；汽车之家 11 月 17 日前瞻；《21世纪经济报道》12 月 4 日。</p>
+    </article>
+
+    <div class="aside">
+      <p>红旗金葵花不并入 H9。易车 11 月 30 日的栏目称，国雅「海韵千年」和国礼「丹霞」把云锦、大漆、苏绣、蜀绣放进座舱，同期有「鼎礼东方」高定艺术展。这篇没有写下哪一种是绣、哪一种是嵌，也没有针数。</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="material">
+    <div class="chapter-label">贰 / 材质</div>
+    <h2>用料</h2>
+    <p class="lead">这一章只记材料本身。切面、镶嵌、针数已在上一章。同一种饰面若有两种写法，两种都留下。</p>
+
+    <article>
+      <div class="idx">01</div>
+      <h3>尊界 S800 典藏大观</h3>
+      <p>座椅正面为全粒面半苯胺真皮，见鸿蒙智行配置表。方向盘为胡桃木环绕贴合。6 月上市稿里，远山青黛的座舱是暖木色，没有写树种；旭日曜金的真木写成灰丝柚木，配色为浅杏与金棕。配置表另有金辉玄墨配檀棕青黛，或配浅杏金棕。树种没有被写成全系同一种。</p>
+      <p>地毯按套装分开。远山青黛为长绒羊毛。旭日曜金为同色长羊绒。锦绣繁花为新西兰羊毛，织法双层威尔顿；靠枕为桑蚕丝。旋钮为水晶。新浪车展稿对 S800 的材料只写到珍稀实木、高档真皮和水晶饰件，没有树种，也没有半苯胺这三个字。</p>
+      <p class="src">鸿蒙智行配置表与官网；新华网 2026 年 6 月 26 日；新浪 11 月 27 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">02</div>
+      <h3>仰望鼎曜</h3>
+      <p>广州开幕稿写棕白双拼，大面积皮革、实木、金属，头枕真丝，脚下羊毛地毯，出风口为和田玉并带宝石。新华财经把内饰色写成棕岩白玉，平安扣以羊脂白玉为基座，上面是钻切红宝石，扶手升起檀香。</p>
+      <p>阿布扎比的发布稿另写半苯胺真皮和羊绒地毯。中国新闻网用“甄选”，IT 之家用“全粒面”。广州稿写的是羊毛。羊毛与羊绒不并成一种地毯。</p>
+      <p class="src">快科技 11 月 27 日；新华财经 11 月 28 日；IT 之家 11 月 7 日；中国新闻网 11 月 8 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">03</div>
+      <h3>红旗 H9</h3>
+      <p>旋钮的材料被写成水晶。探馆稿和 9 月品鉴稿加上 K9，预售稿用“璀璨水晶”，上市稿只写水晶。饰板是真铝与木：上市稿写木纹，探馆稿写桦木。座椅在探馆稿和预售稿里为全粒面 Nappa。内饰色为万霞锦、檀君棕、玄夜黑。</p>
+      <p>央广确认乾崑展台可以体验鸿蒙座舱，没有开材料清单。</p>
+      <p class="src">新浪上市 11 月 27 日；新浪探馆 11 月 26 日；预售稿；9 月 16 日品鉴稿；央广网 11 月 30 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">04</div>
+      <h3>迈巴赫 S 级</h3>
+      <p>新一代的产品说明写，Nappa 真皮从座椅、方向盘铺到仪表板和车窗框架。中控台新增炭灰色开孔橡木，以及琥珀棕色开孔鱼骨纹木饰，内饰色新增榉木棕。银杯为 Robbe &amp; Berking 的银器。</p>
+      <p>同一次首秀给出非动物皮革方案。风暴灰将压纹 ARTICO 与 Mirville 织物并置，织物由亚麻和再生涤纶织成。这是材料上的另一条路，不是 Nappa 的替换名称。广州展台记述没有复述这张材料表。</p>
+      <p class="src">新华网 2026 年 3 月 25 日。</p>
+    </article>
+
+    <article>
+      <div class="idx">05</div>
+      <h3>奥迪 A8L Horch</h3>
+      <p>折页中的座椅面料为华格纳真皮，颜色有黑、干邑棕、珍珠米。60 TFSI 创始人版的内饰包为哈瓦那棕与汉白玉白双拼。饰条上部为白木纹理、天然灰棕色，另可选桉树木纹理、天然灰棕色。装备表中出现 Dinamica，以及深色亚光拉丝铝。目录没有把 Dinamica 的铺设位置逐条写明。</p>
+      <p class="src">一汽奥迪 A8L Horch 折页，2024 年第二季度。</p>
+    </article>
+
+    <article>
+      <div class="idx">06</div>
+      <h3>宝马 i7</h3>
+      <p>配置表按等级分皮料。领先型为 Veganza。尊享型为扩展 Merino，颜色包括松露、阿玛瑞恩红、烟白、摩卡、黑。xDrive60L 为全 Merino，并可选 Merino 与羊绒的组合，黑色配灰，或烟白配浅灰。</p>
+      <p>木饰有棕色椴木细线纹开孔、橡木配灰色高光、白蜡木配灰色金属开孔、黑色细线纹配高光金属、椴木配黑色钢琴漆、灰色白蜡木开孔，以及碳纤维配钢琴漆。xDrive60L 的顶棚为 Alcantara。水晶质感组件在表内各等级都有。广州首秀稿没有把这张表再念一遍。脚注写明，表内“真皮 / 扩展真皮”由真皮和合成皮革组成，比例与包裹范围以实车为准。</p>
+      <p class="src">宝马中国 i7 配置表，适用于 2026 年 4 月起生产的车型。</p>
+    </article>
+  </section>
+
+  <section class="chapter" id="design">
+    <div class="chapter-label">叁 / 设计</div>
+    <h2>布局、后排、纹样</h2>
+    <p class="lead">这一章只看形。座舱被怎样划分，第二排怎样摆，纹样落在门板、座椅还是顶棚，光怎样成为一层表面。屏幕里的软件、扬声器只数，不在这里下结论。</p>
+
+    <div class="trend">
+      <h3>后排被收成一间小室</h3>
+      <p>写明第二排不再是一条长凳的，首先是三篇广州稿。易车写鼎曜为 2+2 四座。快科技把后排写成重点，座椅有腿托，另有独立屏、按键、小桌板和隐私帘。新浪笔下的尊界 S800 同时有行政四座和尊享五座。红旗 H9 的上市稿把后排写成核心体验区，探馆稿写第二排靠背可放到 124 度，侧窗可一键全黑或透亮，中央通道上的屏幕可以取下。</p>
+      <p>其余布局在产品资料里，车展稿没有再清点。典藏大观的配置表是四座，副驾可对折，航空小桌板收在后排扶手里，两侧有伸缩隔断。阿布扎比的鼎曜行政版另有实木后排岛台，和一键折叠的副驾；广州开幕稿没有写岛台。迈巴赫新一代的后排座椅在 19 度到 43.5 度之间，前排靠背可前倾 23 度，腿部空间写到 1.4 米。后排中控台有按银杯收口的双杯架、10 升可拆卸冷藏箱，另可选折叠桌板。Horch 折页写后排双座、歇脚板、折叠桌板和行政头等舱座椅。i7 的 2026 年 4 月配置表里，悬浮式巨幕在尊享型与 xDrive60L，全景星轨天幕在 xDrive60L。11 月 17 日前瞻里的 42.5 度躺角和 31 英寸巨幕，首秀稿和 12 月 4 日的展后稿都没有复核。</p>
+      <p>迈巴赫在广州展台上只被写成后排的仪式感。Horch 没有出现在新华网的一汽奥迪阵容稿里。</p>
+    </div>
+
+    <div class="trend">
+      <h3>中线</h3>
+      <p>被直接写成中轴对称的，是鼎曜。新华财经的广州稿用了这四个字。阿布扎比的行政版说明也用了，并把按键收在后排岛台上。广州稿没有把岛台再写一遍。</p>
+      <p>尊界的中轴对称写在车身。6 月上市稿说金色中轴线配合发光车标，一条 4.5 米的金色腰线延伸到车门板内侧。官网把这条线放在外饰。座舱里与它对应的，是真木和金属拼出的菱形，不是一条被命名的室内中轴。</p>
+      <p>H9、迈巴赫、Horch、i7 的后排资料写的是左右一对座位，中间留扶手、通道或中控。它们没有用“中轴”这个词。</p>
+    </div>
+
+    <div class="trend">
+      <h3>纹样从饰板走到门、座和顶</h3>
+      <p>中国品牌这边，纹样有名字，而且落点不止一块饰板。鼎曜的云纹或山海云雷纹在门板上，一种用劈丝，一种用打孔和刺绣，两篇广州稿各写一种。尊界官网的菱形在真木与金属的镶嵌上；龙、虎、马、牛是木饰的四种选择。远山青黛的座椅是 T 型纹加编织纹，旭日曜金才在 T 型纹上加菱形标识。锦绣繁花绣到顶棚、靠枕和安全带。红旗 H9 的方胜纹出现在 9 月品鉴稿里，位置是木饰、门板饰条和座椅绗缝。金葵花的云锦、大漆、苏绣、蜀绣是另一条产品线上的纹样，和 H9 的方胜不是同一套。</p>
+      <p>德系的纹样停在缝线和木皮。迈巴赫的风暴灰方案把钻石珩缝延到门板，木饰里有鱼骨纹开孔。Horch 是座椅和门板上的菱形缝线，加上木纹饰条。i7 的木饰名称是细线纹、橡木、白蜡木，纹样来自木材本身，配置表没有给它一个中国纹样的名字。</p>
+      <p>没有一篇与本届车展相关的稿件，把苏绣或方胜写到迈巴赫、Horch 或 i7 上。纹样在向门板、座椅和顶棚扩散，扩散的范围仍按品牌分开。</p>
+    </div>
+
+    <div class="trend">
+      <h3>光成为一层表面</h3>
+      <p>鼎曜的广州稿里，新华财经写呼吸灯在门板上勾园林叠景，快科技写隐藏式氛围灯。两种说法都在，不合成一种灯。尊界官网写 116 个切面的旋钮会漾起光，配置表另有 1680 万色氛围灯；锦绣繁花则用刺绣在顶棚上做星空。H9 被写到的受光体是 274 个切面的旋钮，稿子没有写它去照方胜纹。迈巴赫的主动式氛围灯写到 199 颗光源，专属色为玫瑰金和紫水晶。i7 的配置表有水晶质感组件，xDrive60L 另有全景星轨天幕。展前前瞻里的光韵饰板和漫反射氛围灯，没有在展后稿里被复核。</p>
+      <p>光在这几台车上不再只负责照亮。有的贴着门板上的纹样，有的本身被切成许多小面，有的只在配置表里留一个名字。</p>
+    </div>
+
+    <p class="close">形的变化，集中在后排被收成小室，以及纹样从一块饰板走到门、座和顶。针数、树种和切面称呼并没有因此合成一种豪华。云纹与云雷纹，木纹与桦木，四座与四座加五座，仍然并列。</p>
+  </section>
+
+  <footer>
+    <p>记述范围限于与 2026 年广州车展展出车型相关的产品说明和现场报道。尊界 S800 与典藏大观的名称、迈巴赫的展台清单、Horch 是否被新华网点名、i7 与改款 7 系的材料表，都按原文分开，不取其中一篇覆盖其余。</p>
+    <p>2026 年 12 月 7 日整理。</p>
+  </footer>
+</main>
+</body>
+</html>
