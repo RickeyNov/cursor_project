@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新一代奔驰 S 级 · 中期改款资料</title>
+<style>
+  :root {
+    --ink: #1c1915;
+    --muted: #5e584f;
+    --line: #d9d0c2;
+    --paper: #f3eee6;
+    --sheet: #faf7f2;
+    --gold: #8d7044;
+    --gold-2: #c4ae8a;
+    --deep: #14110e;
+    --ok: #2d5a45;
+    --warn: #8a4b32;
+    --wait: #8a6230;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", "Source Han Serif SC", serif;
+    font-size: 17.5px;
+    line-height: 1.75;
+  }
+  a { color: inherit; }
+  .top {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: center;
+    padding: 14px 7vw;
+    background: rgba(243, 238, 230, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+    font-family: "Avenir Next", "PingFang SC", "Noto Sans SC", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .top nav { display: flex; flex-wrap: wrap; gap: 18px; }
+  .top a { text-decoration: none; color: var(--muted); }
+  .top a:hover { color: var(--ink); }
+  header.hero {
+    background: var(--deep);
+    color: #f4efe6;
+    padding: 72px 7vw 64px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 48px;
+    align-items: end;
+  }
+  .kicker {
+    font-family: "Avenir Next", "PingFang SC", sans-serif;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: var(--gold-2);
+    margin: 0 0 18px;
+  }
+  h1 {
+    font-weight: 500;
+    font-size: clamp(40px, 5vw, 68px);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+  }
+  .lede { max-width: 40em; color: #ddd4c6; margin: 0; }
+  .hero-side {
+    border-left: 1px solid rgba(196, 174, 138, 0.45);
+    padding-left: 28px;
+    font-size: 15px;
+    color: #cfc6b8;
+  }
+  .hero-side strong { display: block; color: #f4efe6; font-weight: 500; font-size: 22px; margin-bottom: 6px; }
+  main { padding: 0 7vw 80px; }
+  section { padding-top: 72px; }
+  .sec-no {
+    font-family: "Avenir Next", "PingFang SC", sans-serif;
+    color: var(--gold);
+    letter-spacing: 0.18em;
+    font-size: 12px;
+    margin: 0 0 8px;
+  }
+  h2 {
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin: 0 0 12px;
+  }
+  .rule { width: 72px; height: 1px; background: var(--gold); border: 0; margin: 0 0 22px; }
+  p { margin: 0 0 16px; }
+  .note { color: var(--muted); font-size: 15px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 8px;
+    font-size: 15px;
+    background: var(--sheet);
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    font-family: "Avenir Next", "PingFang SC", sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    background: #ebe4d8;
+  }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tag {
+    display: inline-block;
+    font-family: "Avenir Next", "PingFang SC", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 2px 7px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    margin-right: 6px;
+  }
+  .tag.ok { color: var(--ok); border-color: #b7cfc2; }
+  .tag.wait { color: var(--wait); border-color: #e0c9a4; }
+  .tag.warn { color: var(--warn); border-color: #e3c2b8; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 8px; }
+  .card {
+    background: var(--sheet);
+    border-top: 1px solid var(--ink);
+    padding: 18px 18px 8px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 20px; font-weight: 500; }
+  blockquote {
+    margin: 22px 0;
+    padding: 8px 0 8px 22px;
+    border-left: 1px solid var(--gold);
+    color: var(--ink);
+    font-size: 22px;
+    line-height: 1.45;
+  }
+  blockquote span { display: block; margin-top: 8px; font-size: 14px; color: var(--muted); font-style: normal; }
+  ul { margin: 8px 0 16px; padding-left: 1.1em; }
+  li { margin: 6px 0; }
+  footer {
+    padding: 28px 7vw 48px;
+    color: var(--muted);
+    font-size: 13px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 860px) {
+    header.hero, .grid-2 { grid-template-columns: 1fr; }
+    .hero-side { border-left: 0; padding-left: 0; border-top: 1px solid rgba(196,174,138,.45); padding-top: 22px; }
+    .top { padding: 12px 20px; }
+    header.hero, main, footer { padding-left: 20px; padding-right: 20px; }
+  }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div>S-Class · W223 LCI · 截止 2026-12-17</div>
+    <nav>
+      <a href="#basic">基本信息</a>
+      <a href="#sell">卖点</a>
+      <a href="#design">设计</a>
+      <a href="#trim">配置</a>
+      <a href="#offer">权益</a>
+      <a href="#talk">舆情</a>
+      <a href="#diff">新老对比</a>
+      <a href="#src">来源</a>
+    </nav>
+  </div>
+
+  <header class="hero">
+    <div>
+      <p class="kicker">Mercedes-Benz S-Class · 中国上市前夜</p>
+      <h1>新一代 S 级<br>还没标价。</h1>
+      <p class="lede">12月18日，中期改款 S 级在中国公布售价。车本身并不新：2026年1月29日已在斯图加特发布，德国第二天就能下单。这一版改了大约2700个零件，仍是 W223。下面只写已经核对过的内容。中国指导价、订金和分车型配置，到17日夜里仍然没有。</p>
+    </div>
+    <div class="hero-side">
+      <strong>12月18日</strong>
+      中国公布售价。易车写的是“从官方获悉”。
+      <p style="margin-top:18px">全球新闻稿的入门价是德国 S 350 d 4MATIC，含税 121,356.20 欧元。那不是中国的数字。</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="basic">
+      <p class="sec-no">01 — 产品基本信息</p>
+      <h2>同一代车，换了一套电子架构。</h2>
+      <hr class="rule">
+      <p>内部代号仍是 W223，长轴为 V223。奔驰在140周年的新闻稿里把它写成这一代里最大的一次更新：超过一半零件、约2700个部件全新开发或重新设计。中国媒体叫“新一代”，技术上不是换代。</p>
+      <p>全球节奏：1月29日发布，1月30日德国开放在线配置。美国大约春季交付，韩国大约8月，这两句是媒体对节奏的转述。中国等到12月18日，中间将近11个月。新一代迈巴赫 S 级已经在中国官网销售，S 480 起售 139.80 万元，用的是同一轮的发动机和 MB.OS。18日这场是普通 S 级，两台车不要并成一张配置表。</p>
+      <table>
+        <thead><tr><th>项目</th><th>已核对的说法</th><th>状态</th></tr></thead>
+        <tbody>
+          <tr><td>中国长轴尺寸</td><td>5304 × 1921 × 1503 毫米，轴距 3216 毫米，车长较现款长轴基准增加 14 毫米</td><td><span class="tag">易车转述官方</span></td></tr>
+          <tr><td>德国标准轴距</td><td>ADAC 登记的 S 450 4MATIC：5194 × 1921 × 1503，轴距 3106，转弯圆 11.6 米</td><td><span class="tag">ADAC</span></td></tr>
+          <tr><td>电子架构</td><td>MB.OS，液冷超算，连接辅助驾驶、座舱和行驶，支持多项 OTA</td><td><span class="tag ok">全球官宣</span></td></tr>
+          <tr><td>动力范围</td><td>汽油直六、V8、柴油直六、插电混动；均有 17 千瓦 ISG 与 48 伏</td><td><span class="tag ok">全球官宣</span></td></tr>
+          <tr><td>中国售价</td><td>12月18日公布。17日没有指导价、订金和配置表</td><td><span class="tag wait">尚未公布</span></td></tr>
+          <tr><td>产地与质保</td><td>现款为中国进口、三年不限公里。新款未公布</td><td><span class="tag wait">尚未公布</span></td></tr>
+        </tbody>
+      </table>
+      <p class="note">尺寸出处：易车 2026-12-15《新一代奔驰 S 级将于 12 月 18 日公布售价》；ADAC 车型库 S 450 4MATIC（2026 年 1 月起）。5304 毫米没有出现在 1 月 29 日英文新闻稿里。</p>
+    </section>
+
+    <section id="sell">
+      <p class="sec-no">02 — 核心卖点</p>
+      <h2>灯光、操作系统、后排，三件事。</h2>
+      <hr class="rule">
+      <div class="grid-2">
+        <article class="card">
+          <h3>格栅会发光</h3>
+          <p>面积大约增加 20%，第一次做成发光格栅，里面是重新设计的立体镀铬星徽。易车补充：横向镀铬辐条从 3 条改为 4 条。机盖上的直立星标第一次可以选装自发光，新闻稿写明“上市后不久”才提供，而且看市场。</p>
+        </article>
+        <article class="card">
+          <h3>大灯换成 micro-LED</h3>
+          <p>双星徽造型。高分辨率照明区域扩大约 40%，远光更亮、能耗下降。ULTRA RANGE 最远约 600 米，并且会随动；局部远光避开对向来车。弯道灯同时看摄像头和地图。易车另写能耗降约 50%、灯组重量降 25% 以上，英文稿没有这两个百分数。</p>
+        </article>
+        <article class="card">
+          <h3>中国先上车位到车位</h3>
+          <p>每辆车 10 个外部摄像头、5 个雷达、12 个超声波雷达。标配 MB.DRIVE ASSIST，包含车距、车道居中、变道和增强紧急转向。点到点的 ASSIST PRO 在中国于上市时提供，美国随后，欧洲等法规。泊车第一次覆盖斜列车位，中国首先有循迹倒车。</p>
+        </article>
+        <article class="card">
+          <h3>后排可以开会</h3>
+          <p>长轴头等舱有贯通中控台、冷藏、温控杯托和折叠桌。两块 13.1 英寸屏自带高清摄像头，新闻稿点名 Teams、Zoom、Webex。两只可拆遥控器管座椅、空调、遮阳帘和音量。前排安全带可加热到约 44℃，为的是让人脱掉厚外套。</p>
+        </article>
+      </div>
+      <p>还有几件不那么上镜、但新闻稿写得很明确的事。第四代 MBUX 同时调用 ChatGPT、Bing 和 Gemini，零层界面上有类人形象和 LittleBenz。导航改与谷歌合作，AR 抬头显示把箭头投向路面。这条不要直接写成中国版也用谷歌地图，18 日没有这么说。AIRMATIC 标配，魔术车身控制仍是选装，两者都加上了基于车云的预见阻尼：长减速带到来之前先调软硬。4.5 度后轮转向改为标配，10 度仍是选装；长轴在 10 度配置下，转弯直径缩小近 2 米。方向盘按客户反馈把音量滚轮和车距翘板装了回去。</p>
+      <p>V8 留下了。S 580 4MATIC 长轴的 M 177 Evo 为 395 千瓦（537 马力）、750 牛·米，曲轴改为平面曲轴。直六扭矩最高到 600 牛·米，超增压短时 640。插混纯电续航大约 100 公里，系统功率比上一代最多增加 55 千瓦。</p>
+    </section>
+
+    <section id="design">
+      <p class="sec-no">03 — 设计亮点</p>
+      <h2>星徽从立标蔓延到灯里。</h2>
+      <hr class="rule">
+      <p>这一轮外观的句子其实只有一句：白天和夜里都要认出是奔驰，而且要更近、更大。格栅、立标、前灯、尾灯、地面投影用的是同一套符号。侧裙投影在英文新闻稿里是 “Mercedes-Benz” 字样；有的中文稿写成三叉星光毯。两边同时留着，对外先用新闻稿的文字。</p>
+      <table>
+        <thead><tr><th>位置</th><th>新款</th><th>需要留神的限制</th></tr></thead>
+        <tbody>
+          <tr><td>格栅</td><td>大约 +20%，发光，立体星徽，易车称辐条 3 改 4</td><td>黑边能不能选掉，官方没有说</td></tr>
+          <tr><td>立标</td><td>可选自发光，纳入灯光签名</td><td>全球为选装，且上市后不久才有。1 月有评论认为中国法规可能不让机盖立标发光；12 月易车又写“首次应用”</td></tr>
+          <tr><td>前灯 / 尾灯</td><td>双星徽 micro-LED；尾灯镀铬框内有星徽，易车称两侧各 3 枚</td><td>600 米是 ULTRA RANGE 的最远距离，不是日常近光</td></tr>
+          <tr><td>轮圈</td><td>新 20 英寸多辐，高压铸造，50 根辐条</td><td>新闻稿脚注：上市时不提供</td></tr>
+          <tr><td>车漆</td><td>黑色星空（漆内玻璃鳞片）、绿砾石银哑光进入常规色；深度定制超过 150 色</td><td>英文名 black sparkling、verdesilver magno</td></tr>
+          <tr><td>座舱</td><td>14.4 与 12.3 英寸盖在一块玻璃下，副驾有摄像头隐私模式</td><td>门板和中控台仍有新的木饰。说“木材全部取消”过了</td></tr>
+          <tr><td>座椅</td><td>易车：前排最多 19 个电机，6 种按摩含热石；头等舱靠背 43.5 度，右后腿托 50 度</td><td>这两个角度不在 1 月 29 日英文稿里</td></tr>
+        </tbody>
+      </table>
+      <p>音响有两套伯迈斯特，都是选装。3D 加强了后视镜三角区的高音罩；4D 支持杜比全景声。易车给 4D 的数字是 39 个扬声器、4 个座椅振荡器、1690 瓦。英文新闻稿没写扬声器个数。英国迈巴赫改款资料里出现过 35 个扬声器、8 个激励器、同样 1690 瓦。三组数字不能互相填。</p>
+      <p class="note">Autocar India 还写到指纹识别取消、改为人脸。新闻稿没有这句话，只作为媒体观察，不写进配置。</p>
+    </section>
+
+    <section id="trim">
+      <p class="sec-no">04 — 配置梯度</p>
+      <h2>全球有一张梯子。中国的梯子还没发。</h2>
+      <hr class="rule">
+      <p>18 日之前，不能列出“新款豪华型标配什么、S 500 多什么”。易车的稿子把超级屏、加热安全带、城区领航写成这台车的能力，没有按车型切开。沟通稿习惯先讲顶格。下面把三张不同的梯子分开。</p>
+      <h3 style="font-weight:500;font-size:22px;margin:22px 0 8px">全球，已经可以配置的动力</h3>
+      <table>
+        <thead><tr><th>车型</th><th>动力</th><th>德国价格口径</th></tr></thead>
+        <tbody>
+          <tr><td>S 350 d 4MATIC</td><td>柴油直六 OM 656 Evo，48 伏</td><td class="num">121,356.20 欧元起（含税总价）</td></tr>
+          <tr><td>S 450 d 4MATIC</td><td>更高输出的柴油直六</td><td>新闻稿未单列价格</td></tr>
+          <tr><td>S 450 4MATIC</td><td>M 256 Evo，280 千瓦 / 560 牛·米，系统 297 千瓦</td><td class="num">ADAC 基础价 129,567 欧元</td></tr>
+          <tr><td>S 500 4MATIC</td><td>M 256 Evo，330 千瓦 / 600 牛·米，系统 347 千瓦</td><td class="num">ADAC 基础价 140,170 欧元</td></tr>
+          <tr><td>S 580 4MATIC 长轴</td><td>M 177 Evo，395 千瓦 / 750 牛·米</td><td>新闻稿未单列价格</td></tr>
+          <tr><td>S 450 e / S 580 e</td><td>六缸插混，纯电约 100 公里</td><td>新闻稿未单列价格</td></tr>
+          <tr><td>S 680 GUARD</td><td>6.0 升 V12，VR10 防护</td><td>不是 18 日的民用车</td></tr>
+        </tbody>
+      </table>
+      <p class="note">新闻稿对标配的说法包括：超级屏、第四代 MBUX、MB.DRIVE ASSIST、10/5/12 传感器、AIRMATIC、4.5 度后轮转向。选装或稍后才有：发光立标、10 度后轮转向、魔术车身控制、两套伯迈斯特、头等舱后排、3D 仪表、50 辐轮圈。每条仍带“视市场而定”。</p>
+
+      <h3 style="font-weight:500;font-size:22px;margin:28px 0 8px">中国现款，用来对照，不是新款价格</h3>
+      <table>
+        <thead><tr><th>在售车型</th><th>指导价</th><th>动力与车长</th><th>依据</th></tr></thead>
+        <tbody>
+          <tr><td>S 400 L 特别版</td><td class="num">898,800</td><td>2.5T，230 千瓦，后驱</td><td>2025-10 上市稿</td></tr>
+          <tr><td>S 400 L 商务特别版</td><td class="num">899,800</td><td>2498 毫升，230 千瓦 / 450 牛·米，5290 毫米，5.9 秒</td><td>2026-04 车书</td></tr>
+          <tr><td>S 400 L 商务型</td><td class="num">962,600</td><td>与上一款相同动力</td><td>2026-04 车书</td></tr>
+          <tr><td>S 400 L 豪华型</td><td class="num">1,106,800</td><td>同上。2025-10 上市稿写过 1,147,400</td><td><span class="tag warn">两套价格</span></td></tr>
+          <tr><td>S 450 L 4MATIC</td><td class="num">1,288,300</td><td>仍是 2498 毫升，270 千瓦 / 500 牛·米，5320 毫米，5.6 秒</td><td>2026-04 车书</td></tr>
+          <tr><td>S 500 L 4MATIC 匠心高定</td><td class="num">2,042,600</td><td>3.0T，330 千瓦；扭矩上市稿 560，参数站有 520</td><td>2025-10 上市稿</td></tr>
+        </tbody>
+      </table>
+      <p>现款 S 450 在 2025 年 10 月从 134.32 万元调到 128.83 万元，主动氛围灯改为标配，高端后排娱乐改为选装。车书里，后轮转向只在这一款出现，15,600 元，双向 4.5 度；行政座椅 12,600 元。前三款这两项都是未配备。数字大灯在 S 450 为标配，其余 22,700 元。</p>
+    </section>
+
+    <section id="offer">
+      <p class="sec-no">05 — 上市权益</p>
+      <h2>中国这边，权益栏是空的。</h2>
+      <hr class="rule">
+      <p>截至 12 月 17 日，奔驰中国没有公布订金金额、金融贴息、置换补贴、保养或保险礼包。网易当天的稿子也写了：终端优惠以门店当期政策为准，不预估价格。新款不是纯电，套用充电权益没有依据。</p>
+      <p>能写下来的只有全球已经生效的销售规则。德国从 1 月 30 日可以下单。新闻稿给了一个租赁样本：S 350 d，首付 20%，36 个月，总里程 45,000 公里，月付 1,020 欧元起，含税。数字服务要绑定 Mercedes me ID，免费期结束后付费延长，语音助手属于商店里的 Digital Extra。一部分辅助驾驶可以交车以后再买。这些都不是中国 18 日的金融方案。</p>
+      <p>现款库存会构成事实上的权益。买车网对 2026 款采集的参考价，大约从 63.98 万到 182.76 万，指导价仍是 89.88 万至 204.26 万。这是平台价格，不是官方降价函。新款公布之后，旧款折让可能更大，也可能直接停产，两种可能现在都没有文件。</p>
+      <blockquote>18 日以前，不要把任何“订金抵扣”写进材料。<span>公开渠道没有这条。</span></blockquote>
+    </section>
+
+    <section id="talk">
+      <p class="sec-no">06 — 舆情反馈</p>
+      <h2>骂的是样子，不是底盘。</h2>
+      <hr class="rule">
+      <p>从 1 月底到 12 月，英文和中文的负面几乎集中在两处：格栅，以及三块屏。安全、后排和中国先上车位到车位，被拿来当它仍然是旗舰的理由。没有采用未具名的热搜数字。</p>
+      <ul>
+        <li>Reddit 车主版 1 月 31 日的帖子大约 297 分、212 条评论。高赞意见是格栅过大、黑边廉价、远看像 E 级。内饰被说成厚边框的三屏，不如 EQS 的一整块玻璃，也和一辆高配 E 级拉不开。</li>
+        <li>auto motor und sport 2 月 8 日的评论把发光立标比作大众车上的手法，并具体写到熄屏以后的指纹，以及仪表台和门板之间被切断的过渡。作者的问题是：S 级还要不要保持节制。</li>
+        <li>汽车之家车家号 2 月 6 日用了“整容失败”做标题。论点同样是前脸靠向 E 级、边框厚、质感不如现款。这是评论，不是测量。</li>
+        <li>腾讯新闻 1 月 30 日的标题承认画风变了，正文仍把它放在最好的轿车里，并提醒发光立标可能进不了中国。</li>
+        <li>Team-BHP 5 月的实车评论是少数见过车的长文：车头有气场，星徽灯不纯是装饰；超级屏在 S 级的宽度里比在 EQS 上完整，边框被看成分区而不是缺陷。文末编辑仍写更喜欢老前脸。</li>
+      </ul>
+      <p>12 月 16 日易车网把晚上市写成“反向差别对待”：中国等到年底，但一上市就有车位到车位，欧洲还要等法规。晚上市和中国优先提供 ASSIST PRO，都有出处。文中“与 Momenta 合作”没有出现在 1 月 29 日新闻稿里。迈巴赫中国官网写了 Momenta，普通 S 级是否同一套，17 日还不能定。同一篇里约 20 分钟城区无需干预的试驾，没有媒体名、路线和软件版本，只适合当作舆论里的故事。</p>
+      <p>价格预期停留在现款 89.88 万元起。没有一篇有来源的稿子给出新款加价幅度。</p>
+    </section>
+
+    <section id="diff">
+      <p class="sec-no">07 — 新老款差异</p>
+      <h2>加长的是车头那 14 毫米，不是轴距。</h2>
+      <hr class="rule">
+      <table>
+        <thead><tr><th>项目</th><th>中国现款</th><th>中期改款</th></tr></thead>
+        <tbody>
+          <tr><td>平台</td><td>W223 长轴</td><td>仍是 W223 / V223。新的是 MB.OS 和电子电气架构</td></tr>
+          <tr><td>车长</td><td>S 400 L 为 5290；S 450 L / S 500 L 为 5320</td><td>长轴报道 5304。相对 5290 是 +14；相对 5320 的 S 450 短 16。轴距同为 3216</td></tr>
+          <tr><td>宽 / 高</td><td>1921 / 1503</td><td>1921 / 1503，没有变</td></tr>
+          <tr><td>中国 S 450 发动机</td><td>2.5 升 2498 毫升，270 千瓦 / 500 牛·米，5.6 秒，油耗 8.3 升</td><td>欧洲新 S 450 已是 3.0 升 2999 毫升，280 千瓦 / 560 牛·米。中国换不换这台机，18 日才知道</td></tr>
+          <tr><td>S 500</td><td>上市稿 330 千瓦 / 560 牛·米</td><td>欧洲新机 330 千瓦 / 600 牛·米，超增压 640。名义功率相同，扭矩是差别</td></tr>
+          <tr><td>V8</td><td>普通 S 级没有，在迈巴赫 S 580</td><td>全球 S 580 使用 M 177 Evo，395 千瓦 / 750 牛·米。中国普通 S 级是否引进，未公布</td></tr>
+          <tr><td>前脸</td><td>镀铬格栅，立标不发光</td><td>发光格栅大约 +20%，立标可选发光，灯内有星徽</td></tr>
+          <tr><td>大灯</td><td>几何多光束；数字大灯 S 450 标配，其余 22,700 元</td><td>新一代 micro-LED，照明区域约 +40%，远光最远约 600 米</td></tr>
+          <tr><td>中控</td><td>约 12.8 英寸竖置 OLED，悬浮仪表</td><td>14.4 英寸中控 + 12.3 英寸副驾，一块玻璃；仪表 12.3 英寸，可选 3D</td></tr>
+          <tr><td>后排屏</td><td>后排娱乐与平板，S 450 上曾由标配改为选装</td><td>双 13.1 英寸，带摄像头和两只遥控器</td></tr>
+          <tr><td>后轮转向</td><td>仅 S 450 L 选装，15,600 元，4.5 度</td><td>全球 4.5 度标配，10 度选装。长轴 10 度时转弯直径近减 2 米</td></tr>
+          <tr><td>悬架</td><td>空气悬挂全系有</td><td>AIRMATIC 仍标配，增加车云预见阻尼；魔术车身控制继续选装</td></tr>
+          <tr><td>方向盘</td><td>以触控为主</td><td>加回音量滚轮和车距翘板，官方写明是客户反馈</td></tr>
+          <tr><td>辅助驾驶</td><td>车书中的领航、ACC、车道居中按配置分配，部分带有效期</td><td>传感器改为 10 摄、5 雷达、12 超声波。中国上市即提供点到点。旧名称不能逐条对译</td></tr>
+          <tr><td>定制</td><td>车书中的 MANUFAKTUR 套装，约 9.87 万至 13.36 万元</td><td>新增两款常规特殊漆；深度定制超过 150 种漆、400 种内饰。中国套装价未公布</td></tr>
+        </tbody>
+      </table>
+      <p>德国标准轴距的新 S 450 在 ADAC 上是 4.9 秒、WLTP 8.1 升、整备 2165 公斤、行李厢 530 升、基础轮胎 235/55 R18。这些数字属于短轴车，不能写成中国长轴的成绩。新闻稿给长轴 S 450 的 WLTP 区间是 9.0 至 8.2 升，S 500 为 9.1 至 8.3 升，S 580 为 11.3 至 10.6 升。</p>
+      <p>有一条经常被写错，这里单独拿出来：易车网 12 月 16 日写成后轮转向标配 10 度、转弯半径 5.4 米。1 月 29 日新闻稿写的是 4.5 度标配、10 度选装，长轴在 10 度时转弯直径缩小近 2 米。对外用新闻稿。</p>
+    </section>
+
+    <section id="src">
+      <p class="sec-no">资料</p>
+      <h2>数字从哪儿来。</h2>
+      <hr class="rule">
+      <ul>
+        <li>梅赛德斯-奔驰媒体新闻稿，2026-01-29，<span class="note">The new S-Class: Refined in every detail</span>。价格、537 马力、灯光百分比、传感器数量、脚注，都以此为准。</li>
+        <li>易车 2026-12-15，凤凰转载。文内写“从官方获悉”。5304 毫米、19 个电机、43.5 度、39 个扬声器、250 颗氛围灯，目前只见于这篇中文稿。</li>
+        <li>中国《S 级轿车》车书，手册更新于 2026 年 4 月。现款四款的价格、尺寸和 2.5 升参数按车书。</li>
+        <li>2025-10-27 汽车之家上市稿、10-28 中关村在线。特别版、S 500 和竖屏尺寸。</li>
+        <li>ADAC 车型库，S 450 与 S 500，车系 223 facelift，自 2026 年 1 月。标准轴距和德国基础价。</li>
+        <li>mercedes-benz.com.cn 迈巴赫 S 级产品页，2026-12-17 仍在线。用来把迈巴赫隔在这次发布之外。</li>
+        <li>舆情原文：腾讯新闻 1 月 30 日，Reddit 1 月 31 日，auto motor und sport 2 月 8 日，汽车之家车家号 2 月 6 日，Team-BHP 5 月 14 日，易车网 12 月 16 日。</li>
+      </ul>
+      <p>PChome 12 月 15 日写过 S 580 为 530 马力、插混 576 马力，与新闻稿的 537 马力不一致，没有采用。18 日新闻稿若给出中国车型表，本页里所有“尚未公布”都要换掉。</p>
+    </section>
+  </main>
+  <footer>
+    编校 2026-12-17。此页是上市前的核对底稿，不是厂家价格单。辅助驾驶不替代驾驶员。产品以在华授权经销商展示的中国大陆车型为准。
+  </footer>
+</body>
+</html>
